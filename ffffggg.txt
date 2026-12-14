@@ -2,7 +2,7 @@
 #profile-update-interval: 6
 #support-url: https://t.me/PhantomCreateVPN
 #profile-web-page-url: https://phantom-vpn-official-store.apruxdomain.store/
-#announce: ТГК: @free_vpn123456 !!!! Перед использованием нажмите 🔃 А затем на значек спидометра и выберети сервер с минимальным числом
+#announce: ТГК: @PhantomCreateVPN !!!! Перед использованием нажмите 🔃 А затем на значек спидометра и выберети сервер с минимальным числом
 #subscription-userinfo: upload=0; download=0; total=0; expire=0 
 
 
