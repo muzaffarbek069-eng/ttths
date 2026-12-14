@@ -5,6 +5,5 @@
 #announce: ТГК: @free_vpn123456 !!!! Перед использованием нажмите 🔃 А затем на значек спидометра и выберети сервер с минимальным числом
 #subscription-userinfo: upload=0; download=0; total=0; expire=0 
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyYnlzNzdwcG5hdDZ3Mnln@51.38.127.93:8080#Germany%20%F0%9F%87%A9%F0%9F%87%AA
 
 
