@@ -4,6 +4,6 @@
 #profile-web-page-url: https://phantom-vpn-official-store.apruxdomain.store/
 #announce: ТГК: @PhantomCreateVPN !!!! Перед использованием нажмите 🔃 А затем на значек спидометра и выберети сервер с минимальным числом
 #subscription-userinfo: upload=0; download=0; total=0; expire=0 
-
+vless://04bceda2-98aa-4de4-bdf5-868773e552bb@45.132.179.81:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=ru-out.eclipsecore.is&fp=firefox&pbk=p7hAMp-JGcXnIBeblvzthsNHE-sA0ezvShDxASW5oQw&sid=c167e57472d8b20e&type=tcp&headerType=none#WiFi%20%20%F0%9F%87%B3%F0%9F%87%B1
 
 
