@@ -1,4 +1,4 @@
-#profile-title: Muza_VPN
+#profile-title: Phantom_VPN
 #profile-update-interval: 6
 #support-url: https://t.me/PhantomCreateVPN
 #profile-web-page-url: https://phantom-vpn-official-store.apruxdomain.store/
