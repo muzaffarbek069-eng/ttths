@@ -4,4 +4,4 @@
 #profile-web-page-url: https://phantom-vpn-official-store.apruxdomain.store/
 #announce: ТГК: @free_vpn123456 !!!! Перед использованием нажмите 🔃 А затем на значек спидометра и выберети сервер с минимальным числом
 #subscription-userinfo: upload=0; download=0; total=0; expire=0 
-vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@177.202.76.30:443?security=reality&encryption=none&pbk=G465rpA3czwxSTrjkcl0KK6HohO5G8do2MxjcRbULSA&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=lesson14.schoolpizorbz.xyz&sid=d52f9a703c9bf2d9#%5B%F0%9F%87%B5%F0%9F%87%B1%5D
+
